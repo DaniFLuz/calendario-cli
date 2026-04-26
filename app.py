@@ -16,9 +16,9 @@ def mostrar_calendario(ano, mes, pais):
                 feriado = get_feriado(pais, mes, dia)
 
                 if feriado:
-                    linha += f"{dia:2}*"
+                    linha += f"[{dia:2}*]"
                 else:
-                    linha += f"{dia:2} "
+                    linha += f"[{dia:2}] "
 
             linha += " "
         print(linha)
